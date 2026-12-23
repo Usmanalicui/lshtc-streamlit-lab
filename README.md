@@ -2,6 +2,8 @@
 
 Streamlit app for the practical tasks in `NLP - Lab Final.pdf`: preprocessing, Bag of Words and TF-IDF, POS tagging, named entity recognition, classification, evaluation, and interactive prediction.
 
+**Live app:** [lshtc-nlp-lab.streamlit.app](https://lshtc-nlp-lab.streamlit.app/)
+
 ## Included data
 
 - `data/lshtc/DB_LSHTC4.*` — the three LSHTC4 HSQLDB files from the public [Knowm Datasets GitHub project](https://github.com/knowm/Datasets), which links to the [public database folder](https://drive.google.com/drive/folders/0ByP7_A9vXm17VXhuZzBrcnNubEE?usp=sharing). These files are in the full local ZIP.
@@ -34,9 +36,9 @@ The exporter opens the database read-only and writes the first 12,000 labeled ro
 
 ## Deploy with Streamlit Community Cloud
 
-1. Push the project code and `data/lshtc/train_sample.txt` to a Git repository. `LSHTC_Streamlit_Deploy.zip` is the lightweight bundle for this step.
-2. Create an app in [Streamlit Community Cloud](https://share.streamlit.io/) using `app.py` as the entry point.
-3. Keep the 1 GB `DB_LSHTC4.data` file out of a public Git repository. It is included in `LSHTC_Streamlit_Lab.zip`; the deployed app only needs the small exported training sample.
+The live app is deployed from the public [`Usmanalicui/lshtc-streamlit-lab`](https://github.com/Usmanalicui/lshtc-streamlit-lab) repository with `app.py` as its entry point. The lightweight bundle `LSHTC_Streamlit_Deploy.zip` includes the code and `data/lshtc/train_sample.txt` needed for deployment.
+
+The 1 GB `DB_LSHTC4.data` file is excluded from the public repository. It is included in `LSHTC_Streamlit_Lab.zip`; the deployed app only needs the exported training sample.
 
 ## Project files
 
