@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.class
+.streamlit/secrets.toml
+data/lshtc/DB_LSHTC4.data
+data/lshtc/DB_LSHTC4.script
+data/lshtc/DB_LSHTC4.properties
+*.joblib
